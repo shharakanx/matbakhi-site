@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta name="google-site-verification" content="Zi06W2x2Ew_4qrBkBRXMcu-Mje6mJ7-SH5xXNljpOqA" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطبخي | Matbakhi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>مطبخي</h1>
+  <div class="top-actions">
+    <button id="random-btn">وصفة عشوائية</button>
+    <button id="fav-filter-btn">
+      المفضلة (<span id="fav-count">0</span>)
+    </button>
+  </div>
+</header>
+
+<main>
+  <input type="search" id="search-input" placeholder="ابحث عن وصفة...">
+
+  <nav id="categories-bar">
+    <button class="active" data-category="الكل">الكل</button>
+    <button data-category="الأكلات">الأكلات</button>
+    <button data-category="الكيك">الكيك</button>
+    <button data-category="الحلويات">الحلويات</button>
+    <button data-category="الفطور">الفطور</button>
+    <button data-category="المشروبات">المشروبات</button>
+    <button data-category="الحلويات الباردة">الحلويات الباردة</button>
+  </nav>
+
+  <section id="recipes-grid"></section>
+</main>
+
+<div id="recipe-modal">
+  <div>
+    <button id="close-modal">إغلاق ✕</button>
+    <img id="modal-img" src="" alt="">
+    <p id="modal-category"></p>
+    <h2 id="modal-title"></h2>
+    <button id="modal-fav-btn">أضف للمفضلة</button>
+    <h3>المقادير</h3>
+    <ul id="modal-ingredients"></ul>
+    <h3>طريقة التحضير</h3>
+    <ol id="modal-steps"></ol>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
